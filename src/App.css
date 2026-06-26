@@ -1,0 +1,32 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.app{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  background-color: #3c4453;
+  direction: rtl;
+}
+ 
+.todoCard {
+  transition:  all 0.2s !important;
+}
+.todoCard:hover{
+  padding-top: 15px;
+  padding-bottom: 15px;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+/* Custom Fonts*/
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900 ;  
+  
+}
